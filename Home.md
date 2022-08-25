@@ -3,4 +3,4 @@ All Rea1m content is created by RuneGlazeDonut. This includes Games, Books, Apps
 
 [You can optionally Donate](http://paypal.me/nolator) if you enjoy Rea1m's content
 and want to help out. 
-All money goes to making Rea1m a better place, and Pizza.
+All money goes to making Rea1m a better place, and probably Pizza.
